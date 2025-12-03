@@ -1,0 +1,5 @@
+# Arquivos de dependências (muito grandes e desnecessários no GitHub)
+node_modules/
+
+# Variáveis de ambiente (contém a chave secreta da API)
+.env
